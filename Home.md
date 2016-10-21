@@ -57,7 +57,7 @@ Notice that every time you save settings from `M-x customize` (also available vi
   
     `git clone -o mine git@github.com:myusername/huha-dotfiles.git`
 
-- Alternatively, do a default clone and ename your fork to make clear which is which:
+- Alternatively, do a default clone and rename your fork to make clear which is which:
 
     `git clone -o mine git@github.com:myusername/huha-dotfiles.git`
 
