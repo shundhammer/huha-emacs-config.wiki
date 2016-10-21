@@ -55,16 +55,16 @@ Notice that every time you save settings from `M-x customize` (also available vi
 
 - Clone your fork to a local directory, using `mine` as the name of your fork:
   
-    git clone -o mine git@github.com:myusername/huha-dotfiles.git
+    `git clone -o mine git@github.com:myusername/huha-dotfiles.git`
 
 - Alternatively, do a default clone and ename your fork to make clear which is which:
 
-    git clone -o mine git@github.com:myusername/huha-dotfiles.git  
-    git remote rename origin mine
+    `git clone -o mine git@github.com:myusername/huha-dotfiles.git`
+    `git remote rename origin mine`
 
 - Add the original repo as an additional remote repo, using `upstream` as its name:
 
-    git remote add upstream git@github.com:shundhammer/huha-dotfiles.git
+    `git remote add upstream git@github.com:shundhammer/huha-dotfiles.git`
 
 
 ### Updating
