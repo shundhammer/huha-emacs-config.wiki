@@ -66,16 +66,19 @@ Notice that every time you save settings from `M-x customize` (also available vi
 
     git remote add upstream git@github.com:shundhammer/huha-dotfiles.git
 
+
 ### Updating
+
+This is what you should do every once in a while to get all the latest changes from the original upstream repo:
 
     git fetch --all
     git rebase upstream/master
 
-If there were no conflicts or problems:
+This will fetch data from all remote repos, from upstream and from yours, rebase your local working copy so it now contains the latest changes from upstream and your changes on top of that.
+
+If there were no conflicts or problems (or after you fixed them), push the result to your remote GitHub repo:
 
     git push mine
-
-This will fetch data from all remote repos, from upstream and from yours, rebase your local working copy so it now contains the latest changes from upstream and your changes on top of that, and then push the result to your remote GitHub repo.
 
 
 ## What about ~/.emacs.d ?
