@@ -60,6 +60,7 @@ Notice that every time you save settings from `M-x customize` (also available vi
 - Alternatively, do a default clone and ename your fork to make clear which is which:
 
     `git clone -o mine git@github.com:myusername/huha-dotfiles.git`
+
     `git remote rename origin mine`
 
 - Add the original repo as an additional remote repo, using `upstream` as its name:
