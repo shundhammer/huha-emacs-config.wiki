@@ -14,7 +14,7 @@ how to do that.
 
 ## Byte-compiling the files
 
-Only the List source files (*.el) are supplied in this directory. For better efficiency, it is recommended to byte-compile them:
+Only the Lisp source files (*.el) are supplied in this directory. For better efficiency, it is recommended to byte-compile them:
 
     [sh @ balrog] ~ 2 % emacs ~/.emacs-config
 
